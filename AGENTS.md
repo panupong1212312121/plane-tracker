@@ -24,6 +24,8 @@ Workspace: **`panupong`** (`https://api.plane.so`)
 | **`POST`** | ไปรษณีย์ไทย (Thailand Post) | การปรับแต่งเฉพาะสำหรับระบบไปรษณีย์ไทย (UI Display & CSV Export) |
 | **`PANUP`** | Panupong | งานจัดการภายใน (Internal), สิทธิ์การเข้าถึง (VPN/Access), และระบบโครงสร้างพื้นฐาน (Infra) |
 | **`MA26`** | MOCA - Bootcamp 2026 | โครงการนวัตกรรม MOCA ตามกระบวนการ Stage-Gate และ Six Thinking Hats |
+| **`SNX`** | Softnix Product Tracker | ศูนย์กลางแจ้งและติดตาม Bug, Enhancement และ New Feature ของผลิตภัณฑ์ Softnix (`softnix.co.th`) แยกประเภทด้วย Label/Tag |
+| **`KC`** | Knowledge Center | ระบบ Knowledge Center (OCR Service, Document Ingestion, RAG & Search) |
 
 ---
 
@@ -141,3 +143,11 @@ Every work item created or updated must contain structured HTML in `description_
   ```powershell
   powershell -File scripts\audit-skills.ps1
   ```
+
+---
+
+## 7. Git Workflow Policy
+
+- **Auto-Commit & Push to `main`**: After completing any task that creates or modifies files in this repository, agents **MUST** commit the changes and push to `origin/main` automatically:
+  1. Check `git status` and ensure no `.env`, credential files, or scripts with hardcoded `PLANE_API_KEY` values are staged.
+  2. Stage the task's files, commit with a clear Conventional Commit message (e.g., `feat(plane): ...` or `docs: ...`), and run `git push origin main`.
