@@ -278,7 +278,7 @@
   - งานติดตามของ **พี่เลี้ยง** สำหรับรอบ 1 (`[Mentor #101]`–`[Mentor #108]` + 3 Operations Epics): 11 รายการ
   - งานเตรียมรับน้องคนที่ 2 **"ชารีฟ"** และคนที่ 3 **"ธรรม"** (`[Mentor #201]`, `[Mentor #301]` + 1 Cohort Backlog Epic): 3 รายการ
 - **ค่า Default & เงื่อนไข:**
-  - ทุกงานระบุ `module`, `priority` (`urgent` 4 งาน, `high` 14 งาน, `medium` 6 งาน, `low` 2 งาน), `labels` อย่างน้อย 3 มิติ (`Intern Cohort` + `Work Type` + `Technical Area`), `target_date` (อ้างอิงจากกรอบ 3 สัปดาห์จริงของแต่ละรอบ), และ `description_html` ตามโครงสร้าง `AGENTS.md`
+  - ทุกงานระบุ `module`, `priority` (`urgent` 4 งาน, `high` 13 งาน, `medium` 7 งาน, `low` 2 งาน), `labels` อย่างน้อย 3 มิติ (`Intern Cohort` + `Work Type` + `Technical Area`), `target_date` (อ้างอิงจากกรอบ 3 สัปดาห์จริงของแต่ละรอบ), และ `description_html` ตามโครงสร้าง `AGENTS.md`
   - ผูก `blocking` relations จำนวน **24 เส้น** ครบหลังสร้าง Work Items ทั้งหมดเสร็จ
 
 ### Cycles
