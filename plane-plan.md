@@ -279,7 +279,7 @@
   - งานเตรียมรับน้องคนที่ 2 **"ชารีฟ"** และคนที่ 3 **"ธรรม"** (`[Mentor #201]`, `[Mentor #301]` + 1 Cohort Backlog Epic): 3 รายการ
 - **ค่า Default & เงื่อนไข:**
   - ทุกงานระบุ `module`, `priority` (`urgent` 4 งาน, `high` 14 งาน, `medium` 6 งาน, `low` 2 งาน), `labels` อย่างน้อย 3 มิติ (`Intern Cohort` + `Work Type` + `Technical Area`), `target_date` (อ้างอิงจากกรอบ 3 สัปดาห์จริงของแต่ละรอบ), และ `description_html` ตามโครงสร้าง `AGENTS.md`
-  - ผูก `blocking` relations จำนวน **19 เส้น** ครบหลังสร้าง Work Items ทั้งหมดเสร็จ
+  - ผูก `blocking` relations จำนวน **24 เส้น** ครบหลังสร้าง Work Items ทั้งหมดเสร็จ
 
 ### Cycles
 - **จะสร้าง:** **1 Cycle** สำหรับรอบที่ 1 ที่กำลังดำเนินการอยู่:
