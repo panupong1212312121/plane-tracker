@@ -6,7 +6,7 @@
 > - **รอบ 2 — ชารีฟ (Upcoming):** `2026-12-21` – `2027-01-08` (21 ธ.ค. 2569 – 8 ม.ค. 2570)
 > - **รอบ 3 — ธรรม (Upcoming):** `2027-01-11` – `2027-01-29` (11 – 29 ม.ค. 2570)
 > **ทีม:** พี่เลี้ยงทีม Data (Boat - Mentor & Roleplay Lead) + น้องฝึกงานรอบที่ 1 "เคลม" *(และเตรียมรองรับ "ชารีฟ" รอบ 2, "ธรรม" รอบ 3)*
-> **สถานะ:** draft — รอผู้ใช้ตรวจสอบและยืนยันรายการก่อนสร้างจริงใน Plane (`panupong` / Project Name เสนอ: `Softnix Data Intern Tracker` / Identifier เสนอ: `INTERN`)
+> **สถานะ:** materialized — สร้างจริงใน Plane Workspace `panupong` / Project `Softnix Data Intern Tracker` (`INTERN` · `81aea9b4-cf95-4b86-b228-c60648a24f65`) เรียบร้อยแล้วเมื่อ `2026-12-02`
 
 ---
 
@@ -318,4 +318,34 @@
 
 ## Plane
 
-*(ว่างไว้ในโหมด DRAFT — เมื่อผู้ใช้ยืนยันรายการและสั่งสร้างใน Plane แล้ว จะอัปเดต Project ID/Identifier, Module IDs, Cycle ID, View IDs, Page IDs, Label IDs, Milestone IDs, และรายการ Work Items `INTERN-1`..`INTERN-26` ลงในหมวดนี้)*
+- **Workspace:** `panupong`
+- **Project:** `Softnix Data Intern Tracker` (`INTERN`) · UUID: `81aea9b4-cf95-4b86-b228-c60648a24f65`
+- **Enabled Features:** `modules`, `cycles`, `views`, `pages`, `intakes`
+- **Mapping Script & Artifact:** [create_intern_tracker_project.py](file:///c:/Users/Boat/Desktop/plane-tracker/create_intern_tracker_project.py) · [intern_materialized_mapping.json](file:///c:/Users/Boat/Desktop/plane-tracker/intern_materialized_mapping.json)
+
+### Modules (6)
+- `01. เตรียมความพร้อมและ Kickoff (Mentor Prep & Kickoff)` — `e3cb3d83-d3f5-45b9-a458-dcf054c83f56`
+- `02. คลังข้อมูล, Metadata และ Audit เฉลย (KB Ingestion & QA Audit)` — `16afb773-7919-4878-b1b8-8f008cbcae2d`
+- `03. พัฒนา Prompt, Web Chat Citation & MLflow (Build & Experimentation)` — `784acd40-cb1c-492a-b1b0-e4e2b4976b8f`
+- `04. การโค้ช, Roleplay และ Sync รายสัปดาห์ (Mentor Cadence & Nudges)` — `8bddf3d2-2758-4cc5-9891-6687c7733183`
+- `05. Benchmark, ตรวจทาน และประเมินผลจบ (Verification & Portfolio Eval)` — `9d678645-8638-43ec-99ee-02f2838dd3b6`
+- `06. แผนเตรียมรับรอบถัดไป (Next Cohorts: ชารีฟ & ธรรม)` — `2fcfb1aa-7ace-4f68-b35a-8eb26e1cf51e`
+
+### Cycle (1)
+- `Cycle 1 — รอบ 1: เคลม (30 พ.ย. – 18 ธ.ค. 2569)` — `be13812b-5c14-487e-94f5-df04d849bac5`
+
+### Milestones (6)
+- `M1: [เคลม] Smoke Test & Kickoff Ready` (`2026-11-30`) — `5ac955f2-7f49-491e-8e33-dd1b10b7cc42`
+- `M2: [เคลม] สัปดาห์ 1 — KB Ingested & Seed QA Audited` (`2026-12-04`) — `9a59a7fa-da8a-4f19-9813-f50c6de1c9ee`
+- `M3: [เคลม] สัปดาห์ 2 — Clean PDF, Temporal Prompt & Web Chat Citation` (`2026-12-11`) — `d5263134-e004-435c-ac97-72ece841f32d`
+- `M4: [เคลม] สัปดาห์ 3 — Open Benchmark >= 70% & Official Portfolio Feedback` (`2026-12-18`) — `5623a5f7-2d61-4be4-a726-f88040844f59`
+- `M5: [ชารีฟ] จบรอบที่ 2 (21 ธ.ค. 69 – 8 ม.ค. 70)` (`2027-01-08`) — `d88000dd-9581-4f68-aded-acd1157f15b5`
+- `M6: [ธรรม] จบรอบที่ 3 (11 – 29 ม.ค. 70)` (`2027-01-29`) — `27826463-d813-4fbd-a9e9-a40ca1c6e961`
+
+### Views (4) & Pages (4)
+- **Views:** `All Work` (`70ce98c7-5c72-4f01-9d67-dcb1ae306720`) · `Claim — รอบ 1 Board` (`ab294943-2f0c-4cbd-b3bc-09b68de3985b`) · `Mentor Action & Weekly Sync` (`63e66423-8309-4724-9060-5aeb1d3da3b3`) · `Upcoming Cohorts` (`99f8afe1-949c-4b7e-897a-c633307e0162`)
+- **Pages:** `01. Master Roadmap & Cohort Overview` (`6fe7da36-5b84-453c-940c-706ab6b490f8`) · `02. Day-by-Day Mentor Execution Guide` (`92bcd5eb-280d-4c72-bf4d-fa318f1dd2c2`) · `03. Mentor Playbook` (`da3a7bd7-28d5-445f-b547-b1d0ae11bbc6`) · `04. Ground Truth 10 ข้อ, 10 ไฟล์หลอก & เกณฑ์ประเมิน` (`50606581-0a02-4e79-9a7e-2b093d78344f`)
+
+### Work Items (`INTERN-1` .. `INTERN-26`, 24 `blocked_by` relations)
+- **Parent Epics (`INTERN-1`..`INTERN-6`):** `#1`→`INTERN-1` · `#4`→`INTERN-2` · `#9`→`INTERN-3` · `#15`→`INTERN-4` · `#20`→`INTERN-5` · `#24`→`INTERN-6`
+- **Sub-items (`INTERN-7`..`INTERN-26`):** `#2`→`INTERN-7` · `#3`→`INTERN-8` · `#5`→`INTERN-9` · `#6`→`INTERN-10` · `#7`→`INTERN-11` · `#8`→`INTERN-12` · `#10`→`INTERN-13` · `#11`→`INTERN-14` · `#12`→`INTERN-15` · `#13`→`INTERN-16` · `#14`→`INTERN-17` · `#16`→`INTERN-18` · `#17`→`INTERN-19` · `#18`→`INTERN-20` · `#19`→`INTERN-21` · `#21`→`INTERN-22` · `#22`→`INTERN-23` · `#23`→`INTERN-24` · `#25`→`INTERN-25` · `#26`→`INTERN-26`
