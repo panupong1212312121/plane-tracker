@@ -108,6 +108,7 @@
 | **D3** | [D3] พัฒนาระบบแสดงแหล่งอ้างอิง (Citation + ลิงก์เปิดไฟล์เอกสาร) | — | D1 | High | Softnix | 2026-12-11 | In Progress |
 | **D3.1** | [D3.1] แก้ไขปัญหาลิงก์เปิดไฟล์ต้นฉบับ (Link Resolution & Path Mapping) | D3 | — | Urgent | Softnix | 2026-11-27 | In Progress |
 | **D4** | [D4] จัดทำ API Spec (Swagger) + Sandbox ให้สามารถ | — | — | Urgent | Softnix | 2026-10-30 | In Progress |
+| **D4.1** | [D4.1] รันทดสอบความแม่นยำระบบด้วยชุดคำถาม Question Ground Truth 625 ข้อ | D4 | — | High | Softnix | 2027-01-15 | Todo |
 | **D5.1** | [D5.1] สามารถ: ระบุผู้ประสานงานเทคนิค + ข้อกำหนด Auth/Security ของ Webchat | — | D4 | High | สามารถ | 2026-11-13 | In Progress |
 | **D5.2** | [D5.2] ข้อกำหนด User Management / Auth / Security ของ Webchat + GenAI (ร่วมกัน) | — | D5.1 | High | Joint | 2026-11-30 | In Progress |
 | **D5.3** | [D5.3] สามารถ: เชื่อม Webchat เข้ากับ Agent API | — | D5.2 | High | สามารถ | 2027-02-19 | Backlog |
